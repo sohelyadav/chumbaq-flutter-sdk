@@ -1,7 +1,16 @@
 # Chumbaq Flutter SDK
 
-Deep linking, deferred deep links, events, in-app messages,
-banners, and push notifications for Chumbaq.
+The open-source OneSignal alternative for Flutter. Send push notifications and
+in-app messages to your Android and iOS users from the Chumbaq dashboard, on
+[chumbaq.com](https://chumbaq.com) or on your own server.
+
+What works today: Android push sent from the dashboard, and in-app messages.
+iOS push is built into the SDK, but sending to iOS from the dashboard has not
+yet been checked on a real iPhone.
+
+The hosted service is free up to 2,500 monthly active users.
+[Sign up](https://app.chumbaq.com/register), or self-host
+[Chumbaq](https://github.com/sohelyadav/chumbaq-platform) (AGPL).
 
 ## First push in 10 minutes
 

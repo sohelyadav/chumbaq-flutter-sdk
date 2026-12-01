@@ -1,3 +1,8 @@
+## Unreleased
+
+* Package listing: new pub.dev description and topics, and the README now
+  opens with what the SDK does and what works today. No code changes.
+
 ## 0.2.1
 
 * `IdentifyParams` gains `whatsappOptIn`, sent on `identify`: the person's
